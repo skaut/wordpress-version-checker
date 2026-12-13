@@ -58,7 +58,7 @@ var C = "::", w = class {
 				r && (t ? t = !1 : e += ",", e += `${n}=${E(r)}`);
 			}
 		}
-		return e += `${C}${T(this.message)}`, e;
+		return e += `${C}${T(this.message)}`;
 	}
 };
 function T(e) {
@@ -2014,7 +2014,7 @@ var D = /* @__PURE__ */ g(((e) => {
 			});
 			return s;
 		}
-		return !Number.isNaN(s) && r?.clamp === !0 ? (s = Math.min(Math.max(s, a), i), s = Math.floor(s) % 2 == 0 ? Math.floor(s) : Math.ceil(s), s) : Number.isNaN(s) || s === 0 && Object.is(0, s) || s === 1e400 || s === -1e400 ? 0 : (s = o.util.IntegerPart(s), s %= 2 ** t, n === "signed" && s >= 2 ** t - 1 ? s - 2 ** t : s);
+		return !Number.isNaN(s) && r?.clamp === !0 ? (s = Math.min(Math.max(s, a), i), s = Math.floor(s) % 2 == 0 ? Math.floor(s) : Math.ceil(s)) : Number.isNaN(s) || s === 0 && Object.is(0, s) || s === 1e400 || s === -1e400 ? 0 : (s = o.util.IntegerPart(s), s %= 2 ** t, n === "signed" && s >= 2 ** t - 1 ? s - 2 ** t : s);
 	}, o.util.IntegerPart = function(e) {
 		let t = Math.floor(Math.abs(e));
 		return e < 0 ? -1 * t : t;
@@ -2608,7 +2608,7 @@ var D = /* @__PURE__ */ g(((e) => {
 	}
 	function Te(e, t, n) {
 		let r = "bytes ";
-		return r += $(`${e}`), r += "-", r += $(`${t}`), r += "/", r += $(`${n}`), r;
+		return r += $(`${e}`), r += "-", r += $(`${t}`), r += "/", r += $(`${n}`);
 	}
 	var Ee = class extends n {
 		#e;
@@ -2951,7 +2951,7 @@ var D = /* @__PURE__ */ g(((e) => {
 	function x(e, t) {
 		l(e[t.position - 1] === 34);
 		let n = S((e) => e !== 10 && e !== 13 && e !== 34, e, t);
-		return e[t.position] === 34 ? (t.position++, n = new TextDecoder().decode(n).replace(/%0A/gi, "\n").replace(/%0D/gi, "\r").replace(/%22/g, "\""), n) : null;
+		return e[t.position] === 34 ? (t.position++, n = new TextDecoder().decode(n).replace(/%0A/gi, "\n").replace(/%0D/gi, "\r").replace(/%22/g, "\"")) : null;
 	}
 	function S(e, t, n) {
 		let r = n.position;
@@ -7791,7 +7791,7 @@ ${e.format(t)}
 				r !== "failure" && (t += l(r)), t += ";base64,";
 				let i = new f("latin1");
 				for (let n of e) t += p(i.write(n));
-				return t += p(i.end()), t;
+				return t += p(i.end());
 			}
 			case "Text": {
 				let t = "failure";
@@ -7805,7 +7805,7 @@ ${e.format(t)}
 			case "BinaryString": {
 				let t = "", n = new f("latin1");
 				for (let r of e) t += n.write(r);
-				return t += n.end(), t;
+				return t += n.end();
 			}
 		}
 	}
@@ -12647,12 +12647,12 @@ function $r(e, t, ...n) {
 // src/octokit.ts
 var ei = void 0;
 function ti() {
-	return ei ??= $r(zt("repo-token")), ei;
+	return ei ??= $r(zt("repo-token"));
 }
 // src/repo.ts
 var ni = void 0;
 function ri() {
-	return ni ??= Qr.repo, ni;
+	return ni ??= Qr.repo;
 }
 // src/issue-management.ts
 async function ii(e) {
