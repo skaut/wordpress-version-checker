@@ -78,7 +78,7 @@
     "nock": "^15.0.7",
     "node-fetch": "^3.3.2",
     "npm-run-all2": "^9.1.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "rimraf": "^6.1.4",
     "simple-git-hooks": "^2.14.0",
     "typescript": "^6.0.3",
