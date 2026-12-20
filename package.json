@@ -79,7 +79,7 @@
     "node-fetch": "^3.3.2",
     "npm-run-all2": "^9.1.0",
     "prettier": "^3.10.3",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "simple-git-hooks": "^2.14.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.76.0",
