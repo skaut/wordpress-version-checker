@@ -72,7 +72,7 @@
     "eslint-plugin-perfectionist": "^5.14.0",
     "eslint-plugin-prefer-arrow-functions": "^4.0.0",
     "eslint-plugin-prettier": "^5.5.7",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "jiti": "^2.7.0",
     "mocked-env": "^1.3.5",
     "nock": "^15.0.7",
